@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>College Finder</title>
+  <link href="style.css" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>College Finder</h1>
+    <p>Search colleges by location, cutoff, and department</p>
+  </header>
+
+  <main class="container">
+    <section class="search-panel">
+      <div class="field">
+        <label>Location</label>
+        <input id="location" placeholder="City or state" />
+      </div>
+      <div class="field">
+        <label>Cutoff (min %)</label>
+        <input id="cutoff" type="number" min="0" max="100" placeholder="50" />
+      </div>
+      <div class="field">
+        <label>Department</label>
+        <select id="department">
+          <option value="">Any</option>
+          <option>Computer Science</option>
+          <option>Mechanical</option>
+          <option>Electronics</option>
+          <option>Civil</option>
+        </select>
+      </div>
+      <div class="actions">
+        <button id="searchBtn">Search</button>
+        <button id="resetBtn" class="alt">Reset</button>
+      </div>
+    </section>
+
+    <section class="results">
+      <h2>Results</h2>
+      <div id="resultsList" class="cards"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
